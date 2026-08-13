@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>国外法规动态｜海外召回、欧盟食品安全与税务海关公告</title>
+  <meta name="description" content="菅等跨境国外法规动态自动汇总海外产品安全、美国召回、英国商品安全、欧盟食品安全、税务海关等公告，并提供中文摘要和卖家动作建议。">
+  <meta name="keywords" content="国外法规动态,跨境电商合规,海外产品召回,欧盟食品安全,美国CPSC召回,英国商品安全,VAT税务海关">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://trade.jiandengcun.com/regulatory-watch/">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://trade.jiandengcun.com/regulatory-watch/">
+  <meta property="og:title" content="国外法规动态｜跨境卖家合规公告追踪">
+  <meta property="og:description" content="自动追踪国外召回、产品安全、食品安全和税务海关动态，转换成中文摘要和商家动作建议。">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="./regulatory-watch.css">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-LJGTW3G658"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-LJGTW3G658');
+  </script>
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <a class="side-brand" href="/">
+        <span>贸</span>
+        <div>
+          <strong>菅等跨境</strong>
+          <small>利润 · 物流 · 合规</small>
+        </div>
+      </a>
+      <nav class="side-nav" aria-label="功能导航">
+        <a href="/#calculator"><span>01</span>利润测算</a>
+        <a href="/#seller-guides"><span>02</span>内容指南</a>
+        <a href="/regulatory-watch/" class="active"><span>03</span>法规动态</a>
+        <a href="/#about"><span>04</span>适合卖家</a>
+      </nav>
+      <div class="side-guides">
+        <p>长尾工具页</p>
+        <a href="/de-amazon-profit-calculator/">德国站利润测算</a>
+        <a href="/direct-shipping-vs-overseas-warehouse/">直邮海外仓对比</a>
+        <a href="/cross-border-pricing-calculator/">跨境定价计算</a>
+        <a href="/amazon-vat-profit-calculator/">VAT 利润影响</a>
+        <a href="/europe-compliance-checklist/">欧洲合规提醒</a>
+      </div>
+    </aside>
+
+    <main class="app regulatory-page">
+      <header class="watch-hero">
+        <div>
+          <p class="eyebrow">Regulatory Watch</p>
+          <h1>国外法规动态</h1>
+          <p class="intro">把海外官方公告转换成跨境卖家能直接判断的中文风险提示：哪些类目可能被召回，哪些资料要补，哪些税务海关变化会影响利润。</p>
+        </div>
+        <a class="watch-cta" href="/">返回利润测算</a>
+      </header>
+
+      <section class="watch-summary" aria-label="法规动态说明">
+        <article>
+          <strong>自动拉取</strong>
+          <span>后端定时读取 CPSC、GOV.UK、欧盟税务海关、RASFF 等公告源。</span>
+        </article>
+        <article>
+          <strong>中文摘要</strong>
+          <span>每条动态提供中文风险标题、摘要和卖家需要检查的动作。</span>
+        </article>
+        <article>
+          <strong>选品排雷</strong>
+          <span>适合在采购、上架、入仓、投放前快速排查产品安全和合规风险。</span>
+        </article>
+      </section>
+
+      <section class="daily-brief watch-list" aria-label="国外法规动态列表">
+        <div class="daily-head">
+          <div>
+            <p class="eyebrow">Latest Updates</p>
+            <h2>最新公告列表</h2>
+            <p>点击分类可快速查看食品安全、召回、英国商品安全和税务海关相关动态。</p>
+          </div>
+          <span id="watchDate">正在读取</span>
+        </div>
+        <div class="brief-filters" id="watchFilters" aria-label="法规动态分类筛选">
+          <button class="active" type="button" data-category="all">全部</button>
+          <button type="button" data-category="欧盟食品安全">欧盟食品安全</button>
+          <button type="button" data-category="美国召回">美国召回</button>
+          <button type="button" data-category="英国商品安全">英国商品安全</button>
+          <button type="button" data-category="欧盟税务海关">税务海关</button>
+        </div>
+        <div class="watch-grid" id="watchGrid"></div>
+        <p class="brief-note" id="watchNote">数据来自官方公告源，中文摘要用于经营参考，具体处理仍以原文和当地专业意见为准。</p>
+      </section>
+    </main>
+  </div>
+
+  <script src="./regulatory-watch.js"></script>
+</body>
+</html>
